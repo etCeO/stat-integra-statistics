@@ -2,7 +2,7 @@
 
 **An interactive statistical calculator that transforms integer sequences into meaningful numerical summaries and visual representations.**
 
-[**🌐 View the Live Demo**](https://etceo.github.io/.stAtIntgra/)
+[**🌐 View the Live Demo**](https://etceo.github.io/stat-integra-statistics/)
 
 ---
 
@@ -252,7 +252,7 @@ Round the standard deviation to 2 decimal places.
 
 The easiest way to experience Stat Integra is through the deployed web application:
 
-**[🌐 Launch Stat Integra: Integer Statistics Calculator](https://etceo.github.io/.stAtIntgra/)**
+**[🌐 Launch Stat Integra: Integer Statistics Calculator](https://etceo.github.io/stat-integra-statistics/)**
 
 Enter a sequence of positive integers to explore the calculated statistical measures, sorted values, and graphical representations.
 
@@ -299,7 +299,7 @@ It is not represented as an entirely human-authored web codebase or as a product
 Independent Developer | Data Science Graduate | AI-Assisted Development Enthusiast
 
 - **Email:** [ethan.lopez.ernesto@gmail.com](mailto:ethan.lopez.ernesto@gmail.com)
-- **Live Application:** [Stat Integra: Integer Statistics Calculator](https://etceo.github.io/.stAtIntgra/)
+- **Live Application:** [Stat Integra: Integer Statistics Calculator](https://etceo.github.io/stat-integra-statistics/)
 - **Broader Initiative:** Ethan LLM Works
 
 ---
